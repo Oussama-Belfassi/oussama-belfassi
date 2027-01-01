@@ -45,6 +45,38 @@
 
 ---
 
+---
+
+## 🍀 The Five-Leaf Clover
+
+<div align="center">
+
+<img src="assets/shoulder-carry-shoulder-ride.gif" alt="Black Clover - Asta and his demon" width="480"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1500&color=22C55E&center=true&vCenter=true&width=800&height=50&lines=The+three+leaves+of+the+clover+represent+Faith%2C+Hope+and+Love+%F0%9F%8D%80;Within+a+fourth+leaf+dwells+Good+Luck+%E2%9C%A8;Within+a+fifth+leaf...;...resides+a+DEMON+%F0%9F%98%88%F0%9F%94%A5" alt="Five-leaf clover typing animation" />
+
+<br/>
+
+<table align="center">
+  <tr>
+    <td align="center" width="20%">🍀<br/><b>1st Leaf</b><br/><sub>Faith</sub></td>
+    <td align="center" width="20%">🍀<br/><b>2nd Leaf</b><br/><sub>Hope</sub></td>
+    <td align="center" width="20%">🍀<br/><b>3rd Leaf</b><br/><sub>Love</sub></td>
+    <td align="center" width="20%">✨<br/><b>4th Leaf</b><br/><sub>Good Luck</sub></td>
+    <td align="center" width="20%">😈<br/><b>5th Leaf</b><br/><sub>A Demon</sub></td>
+  </tr>
+</table>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=EF4444&center=true&vCenter=true&width=700&height=40&lines=I+will+never+give+up+%E2%80%94+that's+my+magic+too+%F0%9F%94%A5;Surpassing+my+limits%2C+one+commit+at+a+time+%F0%9F%92%AA" alt="Motivation typing animation" />
+
+</div>
+
+---
+
 ## 🌐 Connect With Me
 
 <p align="center">
@@ -134,10 +166,6 @@
     </td>
   </tr>
 </table>
-
----
-
-## 🏆 GitHub Achievements <p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=Oussama-Belfassi&theme=darkhub&no-frame=true&row=1&column=6" /> </p>
 
 ---
 
