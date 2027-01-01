@@ -94,10 +94,50 @@
   <img src="https://skillicons.dev/icons?i=java,python,c,js,php&theme=dark" />
 </p>
 
+### 🤖 AI & Machine Learning
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,opencv,numpy,pandas&theme=dark" />
+</p>
+
 ### 🔧 Tools & DevOps
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea&theme=dark" />
 </p>
+
+---
+
+## 🧠 My AI Journey
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=A855F7&center=true&vCenter=true&width=800&height=50&lines=Learning+Machine+Learning+%26+Deep+Learning+%F0%9F%A7%A0;Exploring+Computer+Vision+%26+NLP+%F0%9F%91%81%EF%B8%8F;Building+AI-powered+web+%26+mobile+apps+%F0%9F%A4%96;The+future+is+Full-Stack+%2B+AI+%F0%9F%9A%80" alt="AI typing animation" />
+
+</div>
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <h3>📈 Machine Learning</h3>
+      <sub>Regression, classification, model evaluation & data preprocessing</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🧬 Deep Learning</h3>
+      <sub>Neural networks with TensorFlow & PyTorch</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>👁️ Computer Vision</h3>
+      <sub>Image processing & recognition with OpenCV</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>💬 AI-Powered Apps</h3>
+      <sub>Integrating LLMs & ML models into real products</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏆 GitHub Achievements <p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=Oussama-Belfassi&theme=darkhub&no-frame=true&row=1&column=6" /> </p>
 
 ---
 
